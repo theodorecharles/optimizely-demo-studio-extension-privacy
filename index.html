@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Privacy policy for the Optimizely Demo Studio Extension.">
+    <title>Optimizely Demo Studio Extension Privacy Policy</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #0d3a29;
+        --muted: #53695f;
+        --lime: #abff44;
+        --line: #dce5df;
+        --wash: #f4f8f3;
+        --white: #fff;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        background: var(--wash);
+        color: var(--ink);
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        line-height: 1.65;
+      }
+
+      header {
+        background: var(--ink);
+        color: var(--white);
+        padding: 56px 24px 48px;
+      }
+
+      .header-inner,
+      main,
+      footer {
+        width: min(860px, calc(100% - 40px));
+        margin: 0 auto;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 13px;
+        margin-bottom: 30px;
+        font-size: 13px;
+        font-weight: 800;
+        letter-spacing: .13em;
+        text-transform: uppercase;
+      }
+
+      .mark {
+        display: grid;
+        width: 38px;
+        height: 38px;
+        place-items: center;
+        border-radius: 50%;
+        background: var(--lime);
+        color: var(--ink);
+        font-size: 25px;
+        font-weight: 900;
+        letter-spacing: 0;
+      }
+
+      h1 {
+        max-width: 720px;
+        margin: 0 0 10px;
+        font-size: clamp(36px, 6vw, 58px);
+        line-height: 1.05;
+        letter-spacing: -.035em;
+      }
+
+      header p {
+        margin: 0;
+        color: #dbe9e1;
+      }
+
+      main {
+        margin-top: -20px;
+        margin-bottom: 56px;
+        padding: 34px clamp(22px, 5vw, 54px) 48px;
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        background: var(--white);
+        box-shadow: 0 18px 45px rgb(13 58 41 / 8%);
+      }
+
+      h2 {
+        margin: 38px 0 8px;
+        font-size: 22px;
+        line-height: 1.25;
+      }
+
+      h2:first-child { margin-top: 0; }
+      p, li { color: #294b3d; }
+      ul { padding-left: 22px; }
+      li + li { margin-top: 9px; }
+      strong { color: var(--ink); }
+
+      a {
+        color: #087b3c;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 3px;
+      }
+
+      .callout {
+        margin: 28px 0;
+        padding: 18px 20px;
+        border-left: 5px solid var(--lime);
+        background: #f5ffe9;
+      }
+
+      footer {
+        padding: 0 0 48px;
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      @media (max-width: 560px) {
+        header { padding-top: 38px; }
+        main { width: calc(100% - 24px); }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="header-inner">
+        <div class="brand"><span class="mark" aria-hidden="true">O</span> Optimizely Demo Studio</div>
+        <h1>Extension Privacy Policy</h1>
+        <p>Effective August 20, 2026</p>
+      </div>
+    </header>
+
+    <main>
+      <h2>Overview</h2>
+      <p>
+        The Optimizely Demo Studio Extension (the “Extension”) is an internal demonstration and
+        diagnostic tool for authorized Optimizely Solution Engineering users. Its single purpose is
+        to support Optimizely Web Experimentation demonstrations and implementation validation by
+        applying user-selected snippets, displaying live experimentation state and diagnostics, and
+        generating synthetic results when a user explicitly requests them.
+      </p>
+      <div class="callout">
+        The Extension does not sell personal information, serve advertising, perform behavioral
+        profiling, or send browsing data to an independent analytics or developer-operated service.
+      </div>
+
+      <h2>Information the Extension handles</h2>
+      <p>The Extension handles the minimum information needed for its user-facing features:</p>
+      <ul>
+        <li>
+          <strong>Browsing context:</strong> URLs and titles of open HTTP and HTTPS tabs, tab and
+          window identifiers, and navigation status. This information is used to select a matching
+          snippet profile, maintain tab-specific state, and display diagnostics. The Extension does
+          not build or retain a browsing-history database.
+        </li>
+        <li>
+          <strong>Optimizely and website information:</strong> Optimizely project configuration and
+          live state exposed through the Optimizely JavaScript API, including active pages,
+          experiments, campaigns, variations, events, audiences, visitor and browser identifiers,
+          and custom visitor attributes exposed by the inspected implementation. It also examines
+          Optimizely script elements, related resource timing, Content-Security-Policy headers,
+          X-Frame-Options headers, and other implementation metadata needed for diagnostics.
+        </li>
+        <li>
+          <strong>Optimizely network activity:</strong> URLs, methods, response status codes, errors,
+          and timing for Optimizely-related network requests. The Extension does not inspect request
+          bodies, cookies, passwords, or unrelated network traffic.
+        </li>
+        <li>
+          <strong>User configuration:</strong> snippet-profile names, Optimizely snippet URLs, domain
+          regular expressions, per-profile header-removal choices, per-tab overrides, and the console
+          logging preference.
+        </li>
+        <li>
+          <strong>Authentication information:</strong> an optional Optimizely personal API token
+          supplied by the user. The token is required only for project lookup and synthetic-results
+          functionality.
+        </li>
+      </ul>
+
+      <h2>How information is used</h2>
+      <p>The information above is used only to:</p>
+      <ul>
+        <li>match and apply the correct user-configured Optimizely snippet profile;</li>
+        <li>show live Optimizely pages, events, experiments, campaigns, and variations;</li>
+        <li>diagnose snippet placement, initialization, network, CSP, and framing issues;</li>
+        <li>display local diagnostic logs or mirror them to the inspected page’s console; and</li>
+        <li>retrieve project metadata and generate synthetic demo results at the user’s request.</li>
+      </ul>
+
+      <h2>Storage and retention</h2>
+      <p>
+        Snippet profiles, preferences, and the optional API token are stored locally on the user’s
+        device using <code>chrome.storage.local</code>. Per-tab overrides are stored using
+        <code>chrome.storage.session</code>. Live page state and diagnostic logs are maintained in
+        extension memory and are cleared by navigation, the user’s clear-logs action, browser or
+        service-worker lifecycle events, or tab closure.
+      </p>
+      <p>
+        Locally stored settings remain until the user changes them, clears the Extension’s storage,
+        or uninstalls the Extension. Uninstalling the Extension removes its Chrome-managed local
+        storage.
+      </p>
+
+      <h2>External transmissions and sharing</h2>
+      <ul>
+        <li>
+          When project or experiment information is requested, the Extension sends the user’s API
+          token and relevant project identifiers over HTTPS to
+          <code>https://api.optimizely.com</code>.
+        </li>
+        <li>
+          When the user explicitly generates synthetic demo results, synthetic event payloads are
+          sent over HTTPS to <code>https://logx.optimizely.com</code>. These payloads are generated
+          for demonstration and are not derived from the user’s browsing history.
+        </li>
+        <li>
+          When a snippet profile is active, the selected Optimizely Web snippet is loaded from the
+          official Optimizely CDN. Data handling performed by the selected snippet is determined by
+          the inspected site’s Optimizely configuration and applicable agreements.
+        </li>
+      </ul>
+      <p>
+        The Extension does not transmit inspected-page browsing data, diagnostic logs, or stored
+        profiles to the Extension developer. Information is not sold or shared with third parties
+        for advertising, marketing, creditworthiness, or unrelated purposes. Information may be
+        disclosed only when required by applicable law.
+      </p>
+
+      <h2>Permissions</h2>
+      <p>
+        The Extension requires broad HTTP and HTTPS host access because authorized users configure it
+        for arbitrary customer and demonstration domains. Network-rule access is used to redirect a
+        matching Optimizely snippet and, only when explicitly enabled for a profile, remove CSP or
+        X-Frame-Options response headers to support the Optimizely Visual Editor. These permissions
+        are used only for the Extension’s stated purpose.
+      </p>
+
+      <h2>Security</h2>
+      <p>
+        External requests initiated by the Extension use HTTPS. Users should treat personal API
+        tokens as confidential, grant only the access needed for demonstrations, and remove or rotate
+        them when they are no longer required.
+      </p>
+
+      <h2>User choices</h2>
+      <p>
+        Users can disable or remove snippet profiles, disable optional header modifications and
+        console logging, clear diagnostic logs, replace the stored API token, clear extension storage,
+        or uninstall the Extension at any time.
+      </p>
+
+      <h2>Changes to this policy</h2>
+      <p>
+        This policy may be updated when the Extension’s functionality or data practices change. The
+        effective date at the top of this page will identify the latest revision.
+      </p>
+
+      <h2>Contact and broader Optimizely privacy information</h2>
+      <p>
+        Questions about privacy may be sent to
+        <a href="mailto:privacy@optimizely.com">privacy@optimizely.com</a>. Additional information
+        about Optimizely’s privacy practices is available in the
+        <a href="https://www.optimizely.com/legal/privacy-notice">Optimizely Privacy Notice</a>.
+      </p>
+    </main>
+
+    <footer>
+      Optimizely Demo Studio Extension · Privacy Policy
+    </footer>
+  </body>
+</html>
